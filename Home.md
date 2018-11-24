@@ -1,1 +1,5 @@
-Welcome to the education_task_manager wiki!
+# 平成３０年度内定者教育
+
+## ２０１８年１１月２４日
+### ランチ
+ドリアセット
